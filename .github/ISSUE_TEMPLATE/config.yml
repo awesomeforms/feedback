@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, Billing & Private Support
+    url: mailto:support@awesomeforms.io
+    about: Need help with your account, billing, or private workspace? Email our support team directly.
+  - name: Awesome Forms App
+    url: https://awesomeforms.io
+    about: Return to the Awesome Forms web application.
