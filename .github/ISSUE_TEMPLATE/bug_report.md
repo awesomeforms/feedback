@@ -1,9 +1,9 @@
 ---
 name: Bug report
-about: Report a bug in the Awesome Forms builder, dashboard, or live forms
+about: Report an issue in the Awesome Forms builder, dashboard, or live forms
 title: "[Bug]: "
 labels: bug
-assignees: shivapoudel
+assignees: ''
 ---
 
 ### Describe the bug
@@ -24,9 +24,9 @@ A clear and concise description of what went wrong.
 What you expected to happen instead.
 
 ### Environment (if applicable)
-- **Browser & Version:**
-- **Device:**
+- **Browser & Version:** (e.g., Chrome 131, Safari 18)
+- **Device:** (e.g., Desktop macOS, iPhone 15)
 - **Form URL (optional):**
 
-### Screenshots
-Drag and drop any helpful screenshots here.
+### Screenshots or screen recording
+If applicable, drag and drop screenshots here to help explain the problem.
